@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Hi, I'm Bhuvaneshwari Surabhi
 
-<!--
-**Bhuvaneshwarisurabhi/BhuvaneshwariSurabhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Final Year Student  
+💻 Aspiring Software Developer | Web Development Enthusiast  
 
-Here are some ideas to get you started:
+### 🚀 Skills
+- HTML5  
+- CSS3  
+- JavaScript  
+- React.js  
+- Node.js  
+- Express.js  
+- MySQL  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+- **FoodEase – Smart Food Delivery System**  
+  Built using HTML, CSS, React, Node.js with features like real time stock availability and real-time order tracking.
+
+### 🌱 Currently Learning
+- Advanced React  
+- Backend Development  
+- Database Optimization  
+
+### 📫 Contact
+- Email: bhuvaneshwarisurabhi.5@gmail.com
+- GitHub: https://github.com/Bhuvaneshwarisurabhi
+
